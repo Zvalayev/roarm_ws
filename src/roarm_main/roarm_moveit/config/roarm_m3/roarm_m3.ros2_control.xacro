@@ -54,14 +54,19 @@
                 </state_interface>
                 <state_interface name="velocity"/>
             </joint>
-            <joint name="link5_to_gripper_link">
-                <command_interface name="position"/>
-                <state_interface name="position">
-                  <param name="initial_value">${initial_positions['link5_to_gripper_link']}</param>
+            <joint name="right_clamp"> <!-- link5_to_gripper_link больше нет у новой модели. -->
+	        <command_interface name="position"/>
+	        <state_interface name="position">
+                    <param name="initial_value">${initial_positions['right_clamp']}</param>
                 </state_interface>
                 <state_interface name="velocity"/>
             </joint>
-
+           <joint name="left_clamp">
+               <param name="mimic">right_clamp</param>
+               <param name="multiplier">-1</param>
+               <state_interface name="position"/>
+               <state_interface name="velocity"/>
+           </joint>
         </ros2_control>
     </xacro:macro>
 </robot>

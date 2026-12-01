@@ -4,4 +4,4 @@ initial_positions:
   link2_to_link3: 2.618
   link3_to_link4: -1.0472
   link4_to_link5: 0
-  link5_to_gripper_link: 0
+  right_clamp: 0

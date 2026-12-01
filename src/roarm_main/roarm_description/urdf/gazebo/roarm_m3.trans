@@ -56,17 +56,6 @@
   </actuator>
 </transmission>
 
-<transmission name="link5_to_gripper_link_tran">
-  <type>transmission_interface/SimpleTransmission</type>
-  <joint name="link5_to_gripper_link">
-    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
-  </joint>
-  <actuator name="link5_to_gripper_link_actr">
-    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
-    <mechanicalReduction>1</mechanicalReduction>
-  </actuator>
-</transmission>
-
 <transmission name="link5_to_hand_tcp_tran">
   <type>transmission_interface/SimpleTransmission</type>
   <joint name="link5_to_hand_tcp">

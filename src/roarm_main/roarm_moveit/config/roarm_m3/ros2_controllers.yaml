@@ -34,7 +34,7 @@ hand_controller:
     allow_partial_joints_goal: true      
 gripper_controller:
   ros__parameters:
-    joint: link5_to_gripper_link
+    joint: right_clamp
     command_interfaces:
       - position
     state_interfaces:

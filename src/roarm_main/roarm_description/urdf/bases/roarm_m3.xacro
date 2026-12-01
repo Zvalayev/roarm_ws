@@ -5,7 +5,7 @@
 <xacro:include filename="$(find roarm_description)/urdf/gazebo/roarm_m3.trans" />
 <xacro:include filename="$(find roarm_description)/urdf/gazebo/roarm_m3.gazebo" />
 
-<!-- Declared here: this file is also an entry for roarm_description/display.launch.py -->
+<!-- Declared here this file is also an entry for roarm_description/display.launch.py -->
 <xacro:arg name="add_depth_camera" default="false"/>
 <xacro:property name="add_depth_camera" value="$(arg add_depth_camera)"/>
 
@@ -281,22 +281,22 @@
     velocity="3.14" />
 </joint>
 
-<!-- Gripper: right clamp (primary) — STS3215 servo -->
+<!-- Gripper right clamp (primary) — STS3215 servo -->
 <joint name="right_clamp" type="prismatic">
   <origin xyz="0 -0.0159466 0.066909" rpy="0 0 0"/>
   <parent link="link5_1"/>
   <child link="clamp_1"/>
-  <axis xyz="1 0 0"/>
+  <axis xyz="-1 0 0"/>
   <limit lower="0.0" upper="0.037" effort="1.5" velocity="0.05"/>
   <dynamics damping="0.5" friction="0.1"/>
 </joint>
 
-<!-- Gripper: left clamp (mimic of right_clamp, inverted) -->
+<!-- Gripper left clamp (mimic of right_clamp, inverted) -->
 <joint name="left_clamp" type="prismatic">
   <origin xyz="0 -0.0159466 0.066909" rpy="0 0 0"/>
   <parent link="link5_1"/>
   <child link="clamp_2"/>
-  <axis xyz="1 0 0"/>
+  <axis xyz="-1 0 0"/>
   <limit lower="-0.038" upper="0.0" effort="1.5" velocity="0.05"/>
   <dynamics damping="0.5" friction="0.1"/>
   <mimic joint="right_clamp" multiplier="-1" offset="0"/>
